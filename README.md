@@ -33,12 +33,7 @@ The main purpose of this project is to improve my understanding of:
 * Positioning and spacing
 * Creating modern website interfaces
 
-## 📸 Project Preview
 
-
-```markdown
-![YouTube Clone Preview](images/youtube-project.png)
-```
 
 ## 💻 How to Run
 
