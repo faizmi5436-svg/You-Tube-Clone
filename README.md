@@ -35,7 +35,6 @@ The main purpose of this project is to improve my understanding of:
 
 ## 📸 Project Preview
 
-Add a screenshot of your project here:
 
 ```markdown
 ![YouTube Clone Preview](images/youtube-project.png)
